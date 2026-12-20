@@ -4,7 +4,7 @@ My practical learning journey into Python programming and game development.
 
 ## About This Repository
 
-This repository documents my progress while studying *Learn Python Game Development with ChatGPT* by Micheal Lanham.
+This repository documents my progress while studying **Learn Python Game Development with ChatGPT** by Micheal Lanham.
 
 My objective is to understand Python, explore game development, build projects, and learn to use AI as a development assistant.
 
@@ -37,6 +37,6 @@ Every project will focus on understanding the code, solving problems, experiment
 
 ## Author
 
-Soham Gadage
+**Soham Gadage**
 
 GitHub: [@Soham13-bit](https://github.com/Soham13-bit)
